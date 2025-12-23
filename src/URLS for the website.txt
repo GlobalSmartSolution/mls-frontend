@@ -1,0 +1,26 @@
+Purpose	URL
+Landing / Marketing Home	http://localhost:5173/
+Browse Listings	http://localhost:5173/listings
+Single Listing Details	http://localhost:5173/listing/:mlsNumber
+Login Page	http://localhost:5173/login
+Register / Signup	http://localhost:5173/register
+
+
+Purpose	URL	Access
+My Account	http://localhost:5173/account	Any logged-in user
+Billing & Plans	http://localhost:5173/billing	Any logged-in user
+
+
+OWNER / ANALYTICS (OWNER + ADMIN only)
+Purpose	URL	Access
+Owner Dashboard (main)	http://localhost:5173/owner	OWNER + ADMIN
+Owner Dashboard (alias)	http://localhost:5173/owner/dashboard	OWNER + ADMIN
+
+ADMIN (ADMIN only)
+Purpose	URL	Access
+Admin Users (main)	http://localhost:5173/admin	ADMIN
+Admin Users (alias)	http://localhost:5173/admin/users	ADMIN
+
+DEBUG / DEV TOOLS
+Purpose	URL	Access
+Debug Page	http://localhost:5173/debug	Any logged-in user

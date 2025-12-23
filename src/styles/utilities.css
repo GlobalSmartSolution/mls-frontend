@@ -1,0 +1,38 @@
+/* src/styles/utilities.css */
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.text-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  font-size: 0.75rem;
+}
+
+/* For small “pill” tags like MLS#, price bands, etc. */
+.chip-soft {
+  background: rgba(15, 23, 42, 0.75);
+}
+
+/* Generic shadow utility for hero elements */
+.shadow-soft {
+  box-shadow: var(--shadow-soft);
+}
+
+/* Truncate long text (e.g., addresses) */
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+

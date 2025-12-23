@@ -1,0 +1,115 @@
+/* src/styles/layout.css */
+
+/* Overall app shell wrapper */
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: radial-gradient(circle at top, #1d283a 0, #020617 55%, #000 100%);
+}
+
+/* Top bar – used by AppHeader */
+.app-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+  backdrop-filter: blur(16px);
+  background: linear-gradient(
+    135deg,
+    rgba(15, 23, 42, 0.95),
+    rgba(15, 23, 42, 0.85)
+  );
+}
+
+/* Shell content area: sidebar + main */
+.app-shell-inner {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  min-height: 0;
+}
+
+/* Sidebar */
+.app-sidebar {
+  border-right: 1px solid var(--color-border);
+  padding: 1rem;
+  background: radial-gradient(circle at top left, #111827 0, #020617 55%);
+}
+
+/* Main content area */
+.app-main {
+  min-height: 0;
+  padding: 1.5rem 1.75rem;
+}
+
+/* Page container: used for each page root div */
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Page header (title + actions) */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.page-header-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.page-header-title h1 {
+  font-size: 1.4rem;
+}
+
+.page-header-subtitle {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+/* Page grid for top-level cards: used on dashboards & analytics */
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+/* Filters row: used in ListingsPage */
+.filters-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.filters-row-singleline {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+
+/* Responsive tweaks */
+@media (max-width: 960px) {
+  .app-shell-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .app-sidebar {
+    display: none;
+  }
+
+  .app-main {
+    padding-inline: 1rem;
+  }
+
+  .filters-row {
+    grid-template-columns: 1fr;
+  }
+}
+

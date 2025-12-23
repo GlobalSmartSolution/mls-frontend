@@ -1,0 +1,88 @@
+/* src/styles/base.css */
+
+:root {
+  /* Neutrals */
+  --color-bg: #0b1120;         /* deep slate-900-ish background for body */
+  --color-bg-soft: #020617;    /* near-black for shell background */
+  --color-surface: #0f172a;    /* surface cards */
+  --color-surface-soft: #020617;
+
+  /* Brand primary */
+  --color-primary: #38bdf8;    /* sky-400 */
+  --color-primary-soft: rgba(56, 189, 248, 0.1);
+
+  /* Accent / warning / success */
+  --color-accent: #f97316;     /* orange-500 */
+  --color-success: #22c55e;    /* green-500 */
+  --color-danger: #ef4444;     /* red-500 */
+
+  /* Text */
+  --color-text: #e5e7eb;       /* gray-200 */
+  --color-text-muted: #9ca3af; /* gray-400 */
+  --color-border: rgba(148, 163, 184, 0.2);
+
+  /* Radius & shadow */
+  --radius-card: 0.75rem;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.85);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #1d283a 0, #020617 55%, #000 100%);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Default text styles */
+
+h1,
+h2,
+h3,
+h4 {
+  color: #f9fafb;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+p {
+  color: var(--color-text-muted);
+}
+
+/* Scrollbars – subtle and dark */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #4b5563 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: rgba(75, 85, 99, 0.8);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
